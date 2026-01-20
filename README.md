@@ -54,6 +54,10 @@ A.
 
 5. Security – Git uses cryptographic hash functions (SHA-1/SHA-256) to ensure data integrity. This prevents unauthorized changes and keeps the history secure and tamper-proof.
 
+### Q. What is Branches in Git?
+
+A. Branches are a fundamental concept in software development, allowing for the management of different parts of a software project. They enable teams to work on various features independently without affecting the main codebase, known as the master branch. This is crucial in a team setting where multiple features are being developed simultaneously. For instance, in a project to deliver a website, each feature, such as a payment option, can be developed in its own branch. This ensures that the main code remains stable while new features are being tested and developed. Once a feature is complete, it can be merged back into the master branch, integrating the new code with the existing codebase. This process helps maintain code hygiene and prevents conflicts that can arise when multiple developers work on the same code simultaneously.
+
 
 # Lifecycle of Git 
 
